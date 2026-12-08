@@ -7,7 +7,7 @@ Writes exactly one original one-line joke about AI to
 
 import os
 
-JOKE = "My AI finally passed the Turing test \u2014 it ghosted me and blamed the Wi-Fi."
+JOKE = "I asked my AI for a one-line joke, and it gave me 400 tokens of apologies first."
 
 
 def main() -> None:
